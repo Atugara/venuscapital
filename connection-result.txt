@@ -1,0 +1,16 @@
+🔍 MongoDB Connection Test
+==========================
+Timestamp: 2025-09-18T12:52:25.618Z
+
+📍 Connection URI: mongodb+srv://agberryazbab:****@cluster0-project-alt.2gydm09.mongodb.net/authDemo?retryWrites=true&w=majority
+⏳ Attempting to connect to MongoDB Atlas...
+✅ SUCCESS: Connected to MongoDB Atlas!
+📊 Database: authDemo
+🌐 Host: ac-ozxeafu-shard-00-02.2gydm09.mongodb.net
+🔌 Port: 27017
+🔗 Ready State: 1
+🔌 Disconnected successfully
+
+🎉 MongoDB Atlas connection test PASSED!
+
+Test completed at: 2025-09-18T12:52:35.784Z

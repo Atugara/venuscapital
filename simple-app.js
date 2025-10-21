@@ -1,0 +1,28 @@
+const express = require('express');
+const app = express();
+
+console.log('Starting simple Venus Capital server...');
+
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+app.use(express.static('public'));
+
+app.get('/', (req, res) => {
+  console.log('Home route accessed');
+  res.sendFile(__dirname + '/public/index.html');
+});
+
+app.get('/test', (req, res) => {
+  console.log('Test route accessed');
+  res.json({
+    message: 'Venus Capital server is running!',
+    timestamp: new Date().toISOString()
+  });
+});
+
+const PORT = 3000;
+app.listen(PORT, () => {
+  console.log(`Server running on http://localhost:${PORT}`);
+  console.log(`Test endpoint: http://localhost:${PORT}/test`);
+});

@@ -1,0 +1,20 @@
+≡ƒÜÇ Starting Venus Capital application...
+≡ƒöº Passport configuration loaded
+≡ƒôè MongoDB connection state: 0
+≡ƒôè MongoDB connection states: 0=disconnected, 1=connected, 2=connecting, 3=disconnecting
+C:\Users\hygin\OneDrive\Desktop\my website\my-website\app.js:16
+require('./config/passport')(passport);
+                            ^
+
+TypeError: require(...) is not a function
+    at Object.<anonymous> (C:\Users\hygin\OneDrive\Desktop\my website\my-website\app.js:16:29)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Function._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.18.0
